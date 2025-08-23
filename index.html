@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logesh Rajagopal - Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav__brand">
+                    <h1 class="nav__title">Logesh Rajagopal</h1>
+                </div>
+                
+                <div class="nav__menu" id="navMenu">
+                    <a href="#about" class="nav__link">About</a>
+                    <a href="#skills" class="nav__link">Skills</a>
+                    <a href="#experience" class="nav__link">Experience</a>
+                    <a href="#education" class="nav__link">Education</a>
+                    <a href="#contact" class="nav__link">Contact</a>
+                </div>
+                
+                <div class="nav__actions">
+                    <button class="theme-toggle btn btn--secondary" id="themeToggle" aria-label="Toggle theme">
+                        <span class="theme-toggle__icon">🌙</span>
+                    </button>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="card">
+                    <div class="card__body">
+                        <h1 class="hero__title">Logesh Rajagopal</h1>
+                        <p class="hero__subtitle">Software Engineer</p>
+                        <p class="hero__description">
+                            Over 5+ years of experience specializing in front-end development, DevOps, 
+                            Linux server administration, ERP customization, and medical imaging applications. 
+                            Proven track record in leading teams and delivering end-to-end solutions.
+                        </p>
+                        <div class="hero__actions">
+                            <a href="mailto:hello@surlogu.in" class="btn btn--primary">Contact Me</a>
+                            <button onclick="downloadResume()" class="btn btn--secondary">Download Resume</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <h2 class="section__title">About</h2>
+                <div class="card">
+                    <div class="card__body">
+                        <div class="about__grid">
+                            <div class="about__content">
+                                <p>
+                                    I am a dedicated Software Engineer with <strong>5+ years of experience</strong> 
+                                    and <strong>4+ years at Intulogic Pvt Ltd</strong>. My expertise spans across 
+                                    front-end development, DevOps practices, and specialized applications in 
+                                    manufacturing and healthcare industries.
+                                </p>
+                                <p>
+                                    I have a proven track record in leading development teams, building secure 
+                                    and scalable web platforms, and delivering high-performance solutions that 
+                                    focus on exceptional user experience.
+                                </p>
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <strong>Email:</strong> 
+                                        <a href="mailto:hello@surlogu.in">hello@surlogu.in</a>
+                                    </div>
+                                    <div class="contact-item">
+                                        <strong>Phone:</strong> 
+                                        <a href="tel:+919786396442">+91-97863-96442</a>
+                                    </div>
+                                    <div class="contact-item">
+                                        <strong>Location:</strong> Chennai, India
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="about__stats">
+                                <div class="stat-grid">
+                                    <div class="stat">
+                                        <div class="stat__number">5+</div>
+                                        <div class="stat__label">Years Experience</div>
+                                    </div>
+                                    <div class="stat">
+                                        <div class="stat__number">4+</div>
+                                        <div class="stat__label">Years at Intulogic</div>
+                                    </div>
+                                    <div class="stat">
+                                        <div class="stat__number">8+</div>
+                                        <div class="stat__label">Projects Completed</div>
+                                    </div>
+                                    <div class="stat">
+                                        <div class="stat__number">5</div>
+                                        <div class="stat__label">Specializations</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="section">
+                <h2 class="section__title">Skills & Technologies</h2>
+                <div class="skills-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3 class="skills__category">Frontend Development</h3>
+                            <ul class="skills__list">
+                                <li>Angular</li>
+                                <li>React</li>
+                                <li>React Native</li>
+                                <li>Ionic</li>
+                                <li>TypeScript</li>
+                                <li>JavaScript (ES6+)</li>
+                                <li>Responsive UI</li>
+                                <li>Component Architecture</li>
+                                <li>Lazy Loading</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__body">
+                            <h3 class="skills__category">Backend & Database</h3>
+                            <ul class="skills__list">
+                                <li>Python</li>
+                                <li>MySQL</li>
+                                <li>PostgreSQL</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__body">
+                            <h3 class="skills__category">DevOps & Infrastructure</h3>
+                            <ul class="skills__list">
+                                <li>Git</li>
+                                <li>GitLab CI/CD</li>
+                                <li>Jenkins</li>
+                                <li>Docker</li>
+                                <li>AWS</li>
+                                <li>Nginx</li>
+                                <li>Linux (SSH, Firewalls)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__body">
+                            <h3 class="skills__category">Tools & ERP</h3>
+                            <ul class="skills__list">
+                                <li>Frappe</li>
+                                <li>Odoo</li>
+                                <li>Cornerstone.js</li>
+                                <li>AI (LLaMA 3.2B)</li>
+                                <li>Image Processing (OpenCV)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section id="experience" class="section">
+                <h2 class="section__title">Work Experience</h2>
+                
+                <div class="experience-item">
+                    <div class="card">
+                        <div class="card__body">
+                            <div class="experience__header">
+                                <div class="experience__title">
+                                    <h3>Software Engineer</h3>
+                                    <h4>Intulogic Pvt Ltd</h4>
+                                </div>
+                                <div class="experience__duration">Mar 2021 - Present</div>
+                            </div>
+                            
+                            <div class="experience__content">
+                                <h5>Key Responsibilities & Achievements:</h5>
+                                <ul class="experience__list">
+                                    <li>Led front-end development for complex applications using Angular and React</li>
+                                    <li>Managed a development team, focusing on code quality, performance, and mentoring</li>
+                                    <li>Translated UI/UX designs into scalable, mobile-responsive web applications</li>
+                                    <li>Administered Linux servers with automated backup, firewall configuration, and optimization</li>
+                                    <li>Built and managed CI/CD pipelines using GitLab CI, Jenkins, and Docker</li>
+                                    <li>Deployed and monitored applications on cloud platforms (AWS), ensuring uptime and security</li>
+                                    <li>Customized and deployed ERP solutions tailored for the manufacturing sector</li>
+                                    <li>Developed modules for procurement, manufacturing, sales, and reporting</li>
+                                    <li>Provided training, technical documentation, and long-term support for ERP rollouts</li>
+                                    <li>Developed DICOM-compliant web applications for viewing and processing X-ray and MRI images using cornerstone.js</li>
+                                    <li>Ensured healthcare data compliance and optimized performance for large medical files</li>
+                                    <li>Collaborated with radiologists to enhance UI/UX for clinical workflows</li>
+                                    <li>Developed a Retrieval-Augmented Generation (RAG) AI system using the LLaMA 3.2B model</li>
+                                    <li>Built an image processing pipeline to measure clothing dimensions from photos</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="card">
+                        <div class="card__body">
+                            <div class="experience__header">
+                                <div class="experience__title">
+                                    <h3>Webmaster</h3>
+                                    <h4>Seithialai Digital Media</h4>
+                                </div>
+                                <div class="experience__duration">Jun 2020 - Feb 2021</div>
+                            </div>
+                            
+                            <div class="experience__content">
+                                <h5>Key Responsibilities:</h5>
+                                <ul class="experience__list">
+                                    <li>Developed and managed a WordPress news website, including SEO optimization, hosting, and domain management</li>
+                                    <li>Monitored and improved site performance using Google Analytics, Search Console, PageSpeed Insights, and GTmetrix</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section id="education" class="section">
+                <h2 class="section__title">Education & Certifications</h2>
+                
+                <div class="education-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Education</h3>
+                            <div class="education-item">
+                                <h4>Bachelor of Technology</h4>
+                                <p class="institution">SASTRA University</p>
+                                <p class="gpa">GPA: 7.18</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Certifications</h3>
+                            <div class="education-item">
+                                <h4>Angular (Intermediate) Certificate</h4>
+                                <p class="institution">HackerRank</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section">
+                <h2 class="section__title">Contact</h2>
+                
+                <div class="contact-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Get in Touch</h3>
+                            <div class="contact-methods">
+                                <div class="contact-method">
+                                    <strong>Email:</strong>
+                                    <a href="mailto:hello@surlogu.in">hello@surlogu.in</a>
+                                </div>
+                                <div class="contact-method">
+                                    <strong>Phone:</strong>
+                                    <a href="tel:+919786396442">+91-97863-96442</a>
+                                </div>
+                                <div class="contact-method">
+                                    <strong>Location:</strong>
+                                    Chennai, India
+                                </div>
+                            </div>
+                            
+                            <div class="social-links">
+                                <h4>Connect with me</h4>
+                                <div class="social-grid">
+                                    <a href="https://linkedin.com/in/surlogu" target="_blank" class="social-link">LinkedIn</a>
+                                    <a href="https://github.com/surlogu" target="_blank" class="social-link">GitHub</a>
+                                   
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Send a Message</h3>
+                            <form class="contact-form" onsubmit="handleContactForm(event)">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Name</label>
+                                    <input type="text" id="name" name="name" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" id="email" name="email" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Logesh Rajagopal. Built with clean, professional design principles.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
