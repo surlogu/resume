@@ -60,17 +60,16 @@
       "role": "Senior Associate",
       "company": "Vivriti Next",
       "dates": "Sep 2025 - Present",
-      "intro": "Technology functions moved from Vivriti Capital to Vivriti Next in May 2026. Full-stack engineering for a credit underwriting platform spanning borrower evidence, financial analysis, report preparation and review.",
+      "intro": "Full-stack development of enterprise credit underwriting applications. The technology function moved from Vivriti Capital to Vivriti Next in May 2026.",
       "bullets": [
-        "Built collaborative credit-report workspaces with editable financial analysis, section-level locking, live updates and passage-level comments to help analysts and reviewers work together.",
-        "Developed Head of Terms workflows with autosave, validation, supporting documents, permission-aware actions and modification and deferral queues.",
-        "Integrated AI-assisted table extraction from PDFs and images with source comparison, editable results and Excel export or report insertion for analyst verification.",
-        "Contributed to a shared Java PDF rendering service for seven report flows, using reusable Chromium workers, streaming downloads and stored approved reports.",
-        "Built a cross-borrower document review queue with filters, bulk actions and entity breakdowns, supported by server-side filtering and on-demand counts.",
-        "Developed resumable document transfer tooling with audit receipts and reconciliation to distinguish accepted uploads from successfully filed documents.",
-        "Developed CIBIL bureau workflows with status tracking, validation and response reuse for eligible retries. Built financial summary comparisons and borrowing-profile APIs and exports using precise decimal handling for monetary values.",
-        "Used GitHub Copilot and Cursor, followed by Codex, for specification-driven development. Defined acceptance criteria, refined implementation plans and reviewed frontend and backend changes.",
-        "Developed reusable agent skills for feature work and testing. Applied AI assistance to test design, failure investigation and deployment checks, and contributed to targeted UI validation in GitHub Actions."
+        "Developed collaborative credit reporting features with editable financial analysis, live updates, section-level access controls and contextual comments.",
+        "Built credit approval workflows with autosave, validation, supporting documents and role-based actions to support review and decision-making.",
+        "Integrated AI-assisted document and table extraction with source verification, editable results and spreadsheet exports.",
+        "Contributed to a reusable Java PDF generation service supporting report rendering, approved document retrieval and efficient downloads.",
+        "Developed document review queues with filtering and bulk actions, and resumable migration tooling with audit tracking and reconciliation.",
+        "Implemented credit bureau integrations, financial analysis views and borrowing-profile APIs and exports, with validation and precise monetary handling.",
+        "Used GitHub Copilot, Cursor and Codex for specification-driven development, including requirements refinement, implementation planning and code review.",
+        "Developed reusable agent skills for engineering tasks and applied AI assistance to test design, debugging and deployment checks. Contributed to automated UI validation in GitHub Actions."
       ],
       "stack": "React, TypeScript, Redux Toolkit, RTK Query, Java 21, Spring Boot, REST, PostgreSQL, MongoDB, SSE, Python, AWS Bedrock, Gemini, Playwright, PDFBox, GitHub Actions, Helm, Kubernetes"
     },
