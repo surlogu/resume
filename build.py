@@ -2,10 +2,14 @@
 Run python3 build.py, then wkhtmltopdf --enable-local-file-access --page-size A4 --margin-top 0 --margin-bottom 0 --margin-left 0 --margin-right 0 resume-print.html resume.pdf
 """
 import json
+import hashlib
 from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+def asset_version(name):
+    return hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:12]
+
 p = json.loads((ROOT / "profile.json").read_text())
 def e(s):
     return escape(str(s), quote=True)
@@ -32,7 +36,7 @@ html = f'''<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{e(p['summary'])}">
 <title>{e(p['name'])} | Full-Stack Software Engineer</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v={asset_version('style.css')}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -53,7 +57,7 @@ html = f'''<!doctype html>
 <h3 class="credentials-heading">Certifications &amp; recognition</h3><div class="credential-grid">{credential_cards}</div></section>
 <section id="contact"><p class="eyebrow">GET IN TOUCH</p><h2>Contact</h2><div class="panel"><p>{links()}</p><p>{e(p['phone'])} · {e(p['location'])}</p></div></section>
 </main><footer class="wrap">© {e(p['name'])}</footer>
-<script src="app.js" defer></script>
+<script src="app.js?v={asset_version('app.js')}" defer></script>
 </body></html>'''
 (ROOT / "index.html").write_text(html)
 def printjob(x):
