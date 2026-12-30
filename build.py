@@ -50,7 +50,7 @@ def printjob(x):
     return f'<div class="job"><h3>{e(x["role"])} | {e(x["company"])}</h3><p class="date">{e(x["dates"])}</p>' + (f'<p>{e(x["intro"])}</p>' if x["intro"] else '') + f'<ul>{items(x["bullets"])}</ul>' + (f'<p class="stack"><b>Technologies</b> {e(x["stack"])}</p>' if x["stack"] else '') + '</div>'
 skillrows = "".join(f'<p class="skillrow"><b>{e(k)}</b> {e(", ".join(v))}</p>' for k,v in p["skills"].items())
 print_html = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{e(p['name'])} Resume</title><link rel="stylesheet" href="print.css"></head><body>
-<div class="page"><header><h1>{e(p['name'])}</h1><p class="role">{e(p['title'])}</p><p>{e(p['location'])} | {e(p['phone'])} | <a href="mailto:{e(p['email'])}">{e(p['email'])}</a></p><p>{links()} · <a href="{e(p['website'])}">Website</a></p></header>
+<div class="page"><header><h1>{e(p['name'])}</h1><p class="role">{e(p['title'])}</p><p>{e(p['location'])} | {e(p['phone'])} | <a href="mailto:{e(p['email'])}">{e(p['email'])}</a></p><p><a href="{e(p['linkedin'])}">LinkedIn</a> · <a href="{e(p['github'])}">GitHub</a> · <a href="{e(p['website'])}">Website</a></p></header>
 <h2>Professional summary</h2><p>{e(p['summary'])}</p>
 <h2>Professional experience</h2>{printjob(p['experience'][0])}
 </div>
