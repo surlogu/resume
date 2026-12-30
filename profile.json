@@ -121,5 +121,27 @@
       "work": "Developed EHR interfaces and DICOM viewing workflows in collaboration with radiologists.",
       "tools": "Angular, React, Cornerstone.js"
     }
+  ],
+  "credentials": [
+    {
+      "name": "Hacktoberfest 2025: Supercontributor",
+      "issuer": "Hacktoberfest",
+      "date": "Nov 2025"
+    },
+    {
+      "name": "Front-End Engineering with React",
+      "issuer": "CodeSignal",
+      "date": "Oct 2025"
+    },
+    {
+      "name": "Angular (Intermediate) Certificate",
+      "issuer": "HackerRank",
+      "date": "Jun 2025"
+    },
+    {
+      "name": "Problem Solving (Basic) Certificate",
+      "issuer": "HackerRank",
+      "date": "Feb 2021"
+    }
   ]
 }
