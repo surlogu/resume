@@ -33,8 +33,9 @@ html = f'''<!doctype html>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap nav"><a class="brand" href="#main">LR<span> / Portfolio</span></a>
-<nav aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
-<button id="theme" type="button" aria-label="Toggle dark theme" aria-pressed="false">Theme</button></div></header>
+<nav id="mainNav" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<button id="theme" type="button" aria-label="Toggle dark theme" aria-pressed="false">Theme</button>
+<button id="menuToggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
 <main id="main" class="wrap">
 <section class="hero" id="about"><p class="eyebrow">FULL-STACK ENGINEERING · CHENNAI</p>
 <h1>{e(p['name'])}</h1><p class="role">{e(p['title'])}</p><p class="summary">{e(p['summary'])}</p>
