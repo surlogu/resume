@@ -24,3 +24,12 @@
   .has-mobile-menu{scroll-padding-top:75px}
 }
 @media(prefers-reduced-motion:reduce){.menu-toggle span{transition:none}}
+
+.education-card{display:flex;align-items:baseline;gap:12px 24px;flex-wrap:wrap}
+.education-card h3,.education-card p{margin:0}
+.credentials-heading{margin:24px 0 12px}
+.credential-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.credential{padding:16px 20px}
+.credential h4{font-size:16px;line-height:1.4;margin:0 0 4px}
+.credential p{font-size:14px;color:var(--muted);margin:0}
+@media(max-width:680px){.credential-grid{grid-template-columns:1fr}.education-card{display:block}.education-card h3{margin-bottom:6px}}

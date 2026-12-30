@@ -20,6 +20,7 @@ def experience(x):
 skills = "".join(f'<article class="panel skill"><h3>{e(k)}</h3><ul class="chips">{items(v)}</ul></article>' for k,v in p["skills"].items())
 jobs = "".join(experience(x) for x in p["experience"])
 credential_list = "".join(f'<li><strong>{e(c["name"])}</strong> · {e(c["issuer"])} · {e(c["date"])}</li>' for c in p["credentials"])
+credential_cards = "".join(f'<article class="panel credential"><h4>{e(c["name"])}</h4><p>{e(c["issuer"])} <span aria-hidden="true">·</span> {e(c["date"])}</p></article>' for c in p["credentials"])
 print_credentials = "".join(f'<p>{e(c["name"])} | {e(c["issuer"])} | {e(c["date"])}</p>' for c in p["credentials"])
 
 cases = "".join(f'<article class="panel case"><h3>{e(c["title"])}</h3><p>{e(c["context"])}</p><p>{e(c["work"])}</p><p class="stack"><strong>Technologies</strong> {e(c["tools"])}</p></article>' for c in p["selected_work"])
@@ -47,7 +48,9 @@ html = f'''<!doctype html>
 <section id="skills"><p class="eyebrow">CAPABILITIES</p><h2>Skills &amp; technologies</h2><div class="skills">{skills}</div></section>
 <section id="work"><p class="eyebrow">PORTFOLIO</p><h2>Selected work</h2><div class="case-grid">{cases}</div></section>
 <section id="experience"><p class="eyebrow">CAREER</p><h2>Professional experience</h2><div class="jobs">{jobs}</div></section>
-<section id="education"><p class="eyebrow">BACKGROUND</p><h2>Education &amp; certifications</h2><div class="skills"><article class="panel"><h3>Education</h3><p>{e(p['education'])}</p></article><article class="panel"><h3>Certifications &amp; recognition</h3><ul>{credential_list}</ul></article></div></section>
+<section id="education"><p class="eyebrow">BACKGROUND</p><h2>Education &amp; certifications</h2>
+<article class="panel education-card"><h3>Education</h3><p>{e(p['education'])}</p></article>
+<h3 class="credentials-heading">Certifications &amp; recognition</h3><div class="credential-grid">{credential_cards}</div></section>
 <section id="contact"><p class="eyebrow">GET IN TOUCH</p><h2>Contact</h2><div class="panel"><p>{links()}</p><p>{e(p['phone'])} · {e(p['location'])}</p></div></section>
 </main><footer class="wrap">© {e(p['name'])}</footer>
 <script src="app.js" defer></script>
