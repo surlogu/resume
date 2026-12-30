@@ -58,9 +58,9 @@
   "experience": [
     {
       "role": "Senior Associate",
-      "company": "Vivriti Next (formerly Vivriti Capital, renamed May 2026)",
+      "company": "Vivriti Next",
       "dates": "Sep 2025 - Present",
-      "intro": "Full-stack engineering for a credit underwriting platform spanning borrower evidence, financial analysis, report preparation and review.",
+      "intro": "Technology functions moved from Vivriti Capital to Vivriti Next in May 2026. Full-stack engineering for a credit underwriting platform spanning borrower evidence, financial analysis, report preparation and review.",
       "bullets": [
         "Built collaborative credit-report workspaces with editable financial analysis, section-level locking, live updates and passage-level comments to help analysts and reviewers work together.",
         "Developed Head of Terms workflows with autosave, validation, supporting documents, permission-aware actions and modification and deferral queues.",
