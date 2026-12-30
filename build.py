@@ -19,6 +19,8 @@ def experience(x):
     return f'<article class="panel job"><div class="job-head"><div><h3>{e(x["role"])}</h3><p class="company">{e(x["company"])}</p></div><span class="date">{e(x["dates"])}</span></div>{intro}<ul>{items(x["bullets"])}</ul>{stack}</article>'
 skills = "".join(f'<article class="panel skill"><h3>{e(k)}</h3><ul class="chips">{items(v)}</ul></article>' for k,v in p["skills"].items())
 jobs = "".join(experience(x) for x in p["experience"])
+cases = "".join(f'<article class="panel case"><h3>{e(c["title"])}</h3><p>{e(c["context"])}</p><p>{e(c["work"])}</p><p class="stack"><strong>Technologies</strong> {e(c["tools"])}</p></article>' for c in p["selected_work"])
+
 html = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -31,7 +33,7 @@ html = f'''<!doctype html>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap nav"><a class="brand" href="#main">LR<span> / Portfolio</span></a>
-<nav aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
 <button id="theme" type="button" aria-label="Toggle dark theme" aria-pressed="false">Theme</button></div></header>
 <main id="main" class="wrap">
 <section class="hero" id="about"><p class="eyebrow">FULL-STACK ENGINEERING · CHENNAI</p>
@@ -39,6 +41,7 @@ html = f'''<!doctype html>
 <div class="actions"><a class="primary" href="resume.pdf" download="Logesh_Rajagopal_Resume.pdf">Download résumé · PDF</a><a class="secondary" href="mailto:{e(p['email'])}">Contact me</a></div>
 </section>
 <section id="skills"><p class="eyebrow">CAPABILITIES</p><h2>Skills &amp; technologies</h2><div class="skills">{skills}</div></section>
+<section id="work"><p class="eyebrow">PORTFOLIO</p><h2>Selected work</h2><div class="case-grid">{cases}</div></section>
 <section id="experience"><p class="eyebrow">CAREER</p><h2>Professional experience</h2><div class="jobs">{jobs}</div></section>
 <section id="education"><p class="eyebrow">BACKGROUND</p><h2>Education &amp; certifications</h2><div class="skills"><article class="panel"><h3>Education</h3><p>{e(p['education'])}</p></article><article class="panel"><h3>Certification</h3><p>{e(p['certification'])}</p></article></div></section>
 <section id="contact"><p class="eyebrow">GET IN TOUCH</p><h2>Contact</h2><div class="panel"><p>{links()}</p><p>{e(p['phone'])} · {e(p['location'])}</p></div></section>

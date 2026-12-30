@@ -77,11 +77,11 @@
       "role": "Software Engineer",
       "company": "Intulogic Pvt Ltd",
       "dates": "Mar 2021 - Aug 2025",
-      "intro": "Developed web applications for manufacturing and hospital management workflows.",
+      "intro": "Developed web applications for manufacturing and healthcare workflows.",
       "bullets": [
         "Led frontend development with Angular and React, translating designs into responsive applications and mentoring developers on code quality and performance.",
         "Customized ERP workflows for procurement, manufacturing, sales and reporting using Frappe and Odoo.",
-        "Developed hospital management software and clinical web interfaces to support healthcare operations.",
+        "Developed electronic health record (EHR) software and clinical interfaces to support healthcare operations.",
         "Developed DICOM image-viewing workflows with Cornerstone.js and collaborated with radiologists on clinical interfaces.",
         "Built CI/CD pipelines with GitLab CI, Jenkins and Docker, and supported Linux administration and AWS deployments.",
         "Developed a retrieval-augmented generation application using Llama 3.2B and an OpenCV image-processing pipeline for clothing measurements."
@@ -101,5 +101,25 @@
     }
   ],
   "education": "Bachelor of Technology, SASTRA University | GPA 7.18",
-  "certification": "Angular (Intermediate), HackerRank"
+  "certification": "Angular (Intermediate), HackerRank",
+  "selected_work": [
+    {
+      "title": "Collaborative credit reporting",
+      "context": "Credit analysts and reviewers need to update financial reports together.",
+      "work": "Built editable analysis views, live updates and contextual comments with section-level access controls.",
+      "tools": "React, TypeScript, Java, Server-Sent Events"
+    },
+    {
+      "title": "AI-assisted document extraction",
+      "context": "Analysts need to verify data extracted from source documents.",
+      "work": "Integrated extraction with source comparison, editable tables and spreadsheet exports for review.",
+      "tools": "React, Java, AWS Bedrock, Gemini"
+    },
+    {
+      "title": "Clinical software",
+      "context": "Healthcare teams use digital records and medical images in clinical workflows.",
+      "work": "Developed EHR interfaces and DICOM viewing workflows in collaboration with radiologists.",
+      "tools": "Angular, React, Cornerstone.js"
+    }
+  ]
 }
