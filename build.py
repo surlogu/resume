@@ -52,10 +52,10 @@ skillrows = "".join(f'<p class="skillrow"><b>{e(k)}</b> {e(", ".join(v))}</p>' f
 print_html = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{e(p['name'])} Resume</title><link rel="stylesheet" href="print.css"></head><body>
 <div class="page"><header><h1>{e(p['name'])}</h1><p class="role">{e(p['title'])}</p><p>{e(p['location'])} | {e(p['phone'])} | <a href="mailto:{e(p['email'])}">{e(p['email'])}</a></p><p><a href="{e(p['linkedin'])}">LinkedIn</a> · <a href="{e(p['github'])}">GitHub</a> · <a href="{e(p['website'])}">Website</a></p></header>
 <h2>Professional summary</h2><p>{e(p['summary'])}</p>
-<h2>Professional experience</h2>{printjob(p['experience'][0])}
+<h2>Professional experience</h2>{''.join(printjob(x) for x in p['experience'][:2])}
 </div>
 <div class="page second"><header class="smallhead"><b>{e(p['name'])}</b><span>Résumé · 2</span></header>
-<h2>Professional experience (continued)</h2>{''.join(printjob(x) for x in p['experience'][1:])}
+{''.join(printjob(x) for x in p['experience'][2:])}
 <h2>Skills &amp; technologies</h2>{skillrows}
 <h2>Education &amp; certification</h2><p>{e(p['education'])}</p><p>{e(p['certification'])}</p>
 </div></body></html>'''
