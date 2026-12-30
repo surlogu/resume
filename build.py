@@ -55,7 +55,7 @@ print_html = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><tit
 <h2>Professional experience</h2>{printjob(p['experience'][0])}
 </div>
 <div class="page second"><header class="smallhead"><b>{e(p['name'])}</b><span>Résumé · 2</span></header>
-<h2>Additional experience</h2>{''.join(printjob(x) for x in p['experience'][1:])}
+<h2>Professional experience (continued)</h2>{''.join(printjob(x) for x in p['experience'][1:])}
 <h2>Skills &amp; technologies</h2>{skillrows}
 <h2>Education &amp; certification</h2><p>{e(p['education'])}</p><p>{e(p['certification'])}</p>
 </div></body></html>'''
